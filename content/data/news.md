@@ -1,7 +1,54 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://www.linkedin.com/company/itu-brain-lab
-     Written by scripts/update.py on 2026-11-09 12:47 UTC
+     Written by scripts/update.py on 2026-11-15 15:49 UTC
      10 updates -->
+
+<div lang="da">
+
+## Sikke et par inspirerende dage ved Digital Tech Summit! 👏
+
+*November 9, 2026*
+
+Vanen tro var ITU med til at sætte teknologi i perspektiv og til debat ved årets største tech-event 💪
+
+Her samledes forskere, studerende og professionelle for at diskutere samfundets digitalisering.
+
+Et par highlights:
+
+🧑💻 [Oliver Krancher](https://dk.linkedin.com/in/oliver-krancher-04736234) præsenterede ny forskning om generativ AI's betydning for softwareudvikling. Teknologien kan både føre til øget produktivitet og mening for brugeren – men også det modsatte, afhængig af implementering.
+
+🔄 [Zoi Kaoudi](https://dk.linkedin.com/in/zoi-kaoudi-96a4749) og Martin Hentschel fortalte om selvoptimerende datasystemer, og hvordan nye værktøjer kan automatisere processer og optimere effektivitet og energiforbrug.
+
+🚴 [Michael Szell](https://dk.linkedin.com/in/michael-szell) fremviste et nyt open source-værktøj, 𝘽𝙞𝙠𝙚𝙉𝙚𝙩𝙆𝙞𝙩, der bruger algoritmer til at analysere og planlægge cykelnetværk i byer.
+
+🔒 [Noah Syrkis](https://dk.linkedin.com/in/noah-syrkis-62b1ab50) diskuterede AI's betydning for forsvar og sikkerhed. Teknologien åbner nye muligheder, hvis forskningen og kompetencekapaciteten følger med. Men vores afhængighed af digitale systemer medfører også risici, ikke mindst nu hvor AI meget effektivt finder sårbarheder i digitale bolværk. Verifikation af software er derfor helt afgørende, understregede Noah.
+
+💡 [Hubert D. Zając](https://dk.linkedin.com/in/hdzajac) fortalte om AI-innovation med udgangspunkt i de data, en virksomhed faktisk har til rådighed. Mange bliver forblændede af de mest avancerede AI-modeller og det teoretisk mulige, men ofte er der mere værdi og realisme i at starte med en grounded tilgang.
+
+🧠 [Paolo Burelli](https://dk.linkedin.com/in/burelli) demonstrerede, hvordan forskere i [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab) arbejder med at afkode hjernen og den menneskelige bevidsthed vha.  fysiologiske data og kunstig intelligens. Måske kan vi i fremtiden interagere med teknologi alene ved tankens kraft?
+
+📰 [jari Kickbusch](https://dk.linkedin.com/in/jari-kickbusch-11065125) formidlede en spændende debat om falske billeder i nyhedsstrømmen. Hvordan kan journalister og andre skelne virkeligt indhold fra AI-fakes? (Det kan man ikke.) [Jeppe Nørregaard](https://dk.linkedin.com/in/jeppe-n%C3%B8rregaard) og [InReality](https://dk.linkedin.com/company/inreality-io) har en kreativ løsning: Lad os mærke det ægte i stedet for at forsøge at stemple det falske!
+
+💥 [Miguel Sicart](https://dk.linkedin.com/in/miguelsicart) kastede et kritisk blik på AI-agenter, og hvordan vi bør forstå og bruge dem i praksis for at undgå utilsigtet skade. Det hjælper at tænke på dem som en form for rollespil-figurer, der ikke har nogen bagvedliggende intention eller intelligens, men som er gode til at få det til at ligne.
+
+🏴☠️ Kan et cyberangreb lamme Danmark? Oksana Kulyk delte indsigter fra et forskningsprojekt i Ukraine og DK. Risikoen for et storstilet 𝘤𝘺𝘣𝘦𝘳-𝘢𝘳𝘮𝘢𝘨𝘦𝘥𝘥𝘰𝘯 vurderes som lav – men den kumulative effekt af enkeltangreb kan skabe problemer i hverdagen, økonomisk og infrastrukturelt samt skabe øget usikkerhed og mistillid.
+
+🚀 ITU-studerende med idéer og iværksætterambitioner præsenterede deres projekter for publikum på startup-scenen, faciliteret af [ITU NextGen - Innovation and Startup Hub](https://dk.linkedin.com/company/itu-nextgen).
+
+🤝 I ITU-standen var der dialog og snak om samarbejde med forskningscentre, labs, innovationsteams og [ITU Efteruddannelse](https://dk.linkedin.com/showcase/itu-efteruddannelse/).
+
+Stort TAK til alle, der bidrog! 🤗
+
+![](content/media/news/7525617001365667840-1.jpg)
+![](content/media/news/7525617001365667840-2.jpg)
+![](content/media/news/7525617001365667840-3.jpg)
+![](content/media/news/7525617001365667840-4.jpg)
+![](content/media/news/7525617001365667840-5.jpg)
+
+![](content/media/news/authors/it-university-of-copenhagen.jpg)
+*Posted by [IT-Universitetet i København](https://dk.linkedin.com/school/it-university-of-copenhagen/) · [view on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7525617001365667840/)*
+
+</div>
 
 ## Torben Sangild and I had a very interesting discussion on the state of emotion…
 
@@ -170,16 +217,3 @@ Hope to see you there!
 
 ![](content/media/news/authors/burelli.jpg)
 *Posted by [Paolo Burelli](https://dk.linkedin.com/in/burelli) · [view on LinkedIn](https://www.linkedin.com/posts/activity-7495407807177887744-KW1S)*
-
-## Hi, at the ITU brAIn lab, we'll start a project to investigate the cognitive impact of…
-
-*June 8, 2026*
-
-Hi, at the [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab), we'll start a project to investigate the cognitive impact of system failure in human-ai interaction. We will be soon posting an opening for a PhD student; if you are interested or know anybody who could be, please, do not hesitate to contact me.  
-Meanwhile, you can read more about it on today's [IT-Universitetet i København](https://dk.linkedin.com/school/it-university-of-copenhagen/) news: [en.itu.dk/About-ITU/Press/News-from-ITU/2026/ITU-project-wil…](https://en.itu.dk/About-ITU/Press/News-from-ITU/2026/ITU-project-will-study-how-humans-react-when-AI-systems-fail)  
-\#AI \#HAI \#HumanAIInteraction \#PhD \#Research
-
-[ITU project will study how humans react when AI systems fail](https://en.itu.dk/About-ITU/Press/News-from-ITU/2026/ITU-project-will-study-how-humans-react-when-AI-systems-fail)
-
-![](content/media/news/authors/burelli.jpg)
-*Posted by [Paolo Burelli](https://dk.linkedin.com/in/burelli) · [view on LinkedIn](https://www.linkedin.com/posts/activity-7469757117797666817-nmsN)*

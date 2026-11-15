@@ -1,7 +1,7 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://researcher.itu.dk/p/en/organisations/brain-lab
-     Written by scripts/update.py on 2026-11-09 12:47 UTC
-     23 publications -->
+     Written by scripts/update.py on 2026-11-15 15:49 UTC
+     24 publications -->
 
 ## 2026
 
@@ -19,9 +19,9 @@ Dixen, L. (2026) Turning the AI microscope on the brain, PhD thesis, ITU-DS. Ava
 
 *Research output: Theses › PhD thesis*
 
-### [Spatiotemporal Convolutions on EEG signal: A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional](https://researcher.itu.dk/p/en/research-outputs/spatiotemporal-convolutions-on-eeg-signal-a-representation-learni)
+### [Spatiotemporal Convolutions on EEG signal - A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets.](https://researcher.itu.dk/p/en/research-outputs/spatiotemporal-convolutions-on-eeg-signal-a-representation-learni)
 
-Dixen, L., Heinrich, S. and Burelli, P. (2026) ‘Spatiotemporal Convolutions on EEG signal: A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional’, in 4th cognitive models and artificial intelligence conference, Proceedings of the cognitive models and artificial intelligence conference, Presented at the Symposium on AI & Neuroscience, IEEE. Available at: https://doi.org/10.48550/arXiv.2605.03874.
+Dixen, L., Heinrich, S. and Burelli, P. (2026) ‘Spatiotemporal Convolutions on EEG signal - A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets.’, in 4th cognitive models and artificial intelligence conference, Proceedings of the cognitive models and artificial intelligence conference, Presented at the Symposium on AI & Neuroscience, IEEE. Available at: https://doi.org/10.48550/arXiv.2605.03874.
 
 DOI: [10.1109/aicconf69182.2026.11600693](https://doi.org/10.1109/aicconf69182.2026.11600693)
 
@@ -47,13 +47,11 @@ Volden, T.V.S. (2026) Confusion and games: an investigation on the player learni
 
 *Research output: Theses › PhD thesis*
 
-### [Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)](https://researcher.itu.dk/p/en/research-outputs/advancing-face-to-face-emotion-communication-a-multimodal-dataset)
+### [Atari Games Challenge: A Pilot Study on Multimodal Player Experience Assessment](https://researcher.itu.dk/p/en/research-outputs/fqsyphpqbtfy-709fc7db-7986-466a-98a0-af6087a47a09)
 
-Seikavandi, M.J., Dixen, L., Fimland, J., Desu, S.K., Zserai, A.-B., Lee, Y.S., Barrett, M.J. and Burelli, P. (2026) ‘Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)’, IEEE Transactions on Affective Computing. Available at: https://doi.org/10.48550/arXiv.2504.18969.
+Jarma Montoya, O., Manca, E., Volden, T.V.S. and Burelli, P. (2026) ‘Atari Games Challenge: A Pilot Study on Multimodal Player Experience Assessment’, in Proceedings of the 2026 IEEE conference on games, Presented at the Conference on Games, arXiv. Available at: https://doi.org/10.48550/arXiv.2605.27261.
 
-DOI: [10.1109/taffc.2026.3710632](https://doi.org/10.1109/taffc.2026.3710632)
-
-*Research output: Journal Article or Conference Article in Journal › Journal article*
+*Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
 ## 2025
 
@@ -126,6 +124,14 @@ Loo, M.M.Z., Lužkov, G. and Burelli, P. (2025) ‘AntiCheatPT: A Transformer-Ba
 DOI: [10.1109/cog64752.2025.11114092](https://doi.org/10.1109/cog64752.2025.11114092)
 
 *Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
+
+### [Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)](https://researcher.itu.dk/p/en/research-outputs/advancing-face-to-face-emotion-communication-a-multimodal-dataset)
+
+Seikavandi, M.J., Dixen, L., Fimland, J., Desu, S.K., Zserai, A.-B., Lee, Y.S., Barrett, M.J. and Burelli, P. (2025) ‘Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)’, IEEE Transactions on Affective Computing. Available at: https://doi.org/10.48550/arXiv.2504.18969.
+
+DOI: [10.1109/taffc.2026.3710632](https://doi.org/10.1109/taffc.2026.3710632)
+
+*Research output: Journal Article or Conference Article in Journal › Journal article*
 
 ## 2024
 
