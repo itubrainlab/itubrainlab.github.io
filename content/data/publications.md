@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://researcher.itu.dk/p/en/organisations/brain-lab
-     Written by scripts/update.py on 2026-11-15 15:49 UTC
+     Written by scripts/update.py on 2026-11-16 12:42 UTC
      24 publications -->
 
 ## 2026
