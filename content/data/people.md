@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://researcher.itu.dk/p/en/organisations/brain-lab
-     Written by scripts/update.py on 2026-11-16 12:41 UTC
+     Written by scripts/update.py on 2026-11-30 15:18 UTC
      10 persons -->
 
 ## Lab Coordinators
@@ -35,9 +35,7 @@ Data Science - Assistant Lecturer · brAIn lab  - Lab Assistant · brAIn lab
 
 ### [Gabriel Cristian Circiu](https://researcher.itu.dk/p/en/persons/gabriel-cristian-circiu)
 
-[admgaci@itu.dk](mailto:admgaci@itu.dk)
-
-Data Science - Assistant Lecturer · brAIn lab  - Lab Assistant
+brAIn lab  - Lab Assistant
 
 ![](assets/img/people/mihaela-yurieva-hristova.svg)
 

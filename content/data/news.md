@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://www.linkedin.com/company/itu-brain-lab
-     Written by scripts/update.py on 2026-11-16 12:40 UTC
+     Written by scripts/update.py on 2026-11-30 15:17 UTC
      10 updates -->
 
 <div lang="da">
