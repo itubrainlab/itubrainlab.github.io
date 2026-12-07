@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://researcher.itu.dk/p/en/organisations/brain-lab
-     Written by scripts/update.py on 2026-11-30 15:18 UTC
+     Written by scripts/update.py on 2026-12-07 15:09 UTC
      10 persons -->
 
 ## Lab Coordinators
@@ -37,7 +37,7 @@ Data Science - Assistant Lecturer · brAIn lab  - Lab Assistant · brAIn lab
 
 brAIn lab  - Lab Assistant
 
-![](assets/img/people/mihaela-yurieva-hristova.svg)
+![](assets/img/people/mihaela-yurieva-hristova.jpg)
 
 ### [Mihaela Yurieva Hristova](https://researcher.itu.dk/p/en/persons/mihaela-yurieva-hristova-3)
 

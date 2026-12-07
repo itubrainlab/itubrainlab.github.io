@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://www.linkedin.com/company/itu-brain-lab
-     Written by scripts/update.py on 2026-11-30 15:17 UTC
+     Written by scripts/update.py on 2026-12-07 15:08 UTC
      10 updates -->
 
 <div lang="da">
@@ -112,7 +112,7 @@ It was also great to spend time with [Paolo Burelli](https://dk.linkedin.com/in/
 
 The conference was a great opportunity to connect with the community, discuss ideas and get fresh inspiration for our upcoming Mega Capture of multiparty conversations at the CogniSense Lab at GN Hearing.
 
-Many thanks to all my co-authors across these two papers: [Paolo Burelli](https://dk.linkedin.com/in/burelli), [Shan Ahmed Shaffi](https://dk.linkedin.com/in/shanahmedshaffi), [Tanya Ignatenko](https://nl.linkedin.com/in/tanya-ignatenko-373bb82), [Fabricio Batista Narcizo](https://dk.linkedin.com/in/fabricionarcizo), Anna Obara, [Alice Modica](https://dk.linkedin.com/in/alice-modica-a18589302), [Jesper Bünsow Boldt](https://dk.linkedin.com/in/jbboldt) and [Andrew Dittberner](https://www.linkedin.com/in/andrew-dittberner-5233783).And thank you to [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab), [GN Advanced Science](https://dk.linkedin.com/showcase/gn-advanced-science/) and [Innovation Fund Denmark](https://dk.linkedin.com/company/danmarksinnovationsfond) for supporting this work.
+Many thanks to all my co-authors across these two papers: [Paolo Burelli](https://dk.linkedin.com/in/burelli), [Shan Ahmed Shaffi](https://dk.linkedin.com/in/shanahmedshaffi), [Tanya Ignatenko](https://nl.linkedin.com/in/tanya-ignatenko-373bb82), [Fabricio Batista Narcizo](https://dk.linkedin.com/in/fabricionarcizo), Anna Obara, [Alice Modica](https://dk.linkedin.com/in/alice-modica-a18589302), [Jesper Bünsow Boldt](https://dk.linkedin.com/in/jbboldt) and [Andrew Dittberner](https://www.linkedin.com/in/andrew-dittberner-5233783).And thank you to [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab), GN Advanced Science and [Innovation Fund Denmark](https://dk.linkedin.com/company/danmarksinnovationsfond) for supporting this work.
 
 📄 Pseudo-Label Augmentation paper  
 [dl.acm.org/doi/abs/10.1145/3776591.3837044](https://dl.acm.org/doi/abs/10.1145/3776591.3837044)  
@@ -163,7 +163,7 @@ If you’re in Malmö and interested in wearable AI, multimodal sensing or under
 
 [Tanya Ignatenko](https://nl.linkedin.com/in/tanya-ignatenko-373bb82) [Fabricio Batista Narcizo](https://dk.linkedin.com/in/fabricionarcizo) [Paolo Burelli](https://dk.linkedin.com/in/burelli) [Jesper Bünsow Boldt](https://dk.linkedin.com/in/jbboldt) [Andrew Dittberner](https://www.linkedin.com/in/andrew-dittberner-5233783)
 
-[GN Advanced Science](https://dk.linkedin.com/showcase/gn-advanced-science/) [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab) [IT-Universitetet i København](https://dk.linkedin.com/school/it-university-of-copenhagen/)  
+GN Advanced Science [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab) [IT-Universitetet i København](https://dk.linkedin.com/school/it-university-of-copenhagen/)  
 \#ECCV2026 \#WearableAI \#MultimodalAI \#AffectiveComputing \#CogniSense \#GNHearing
 
 ![](content/media/news/7502677201964756992-1.jpg)

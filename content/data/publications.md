@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://researcher.itu.dk/p/en/organisations/brain-lab
-     Written by scripts/update.py on 2026-11-30 15:18 UTC
+     Written by scripts/update.py on 2026-12-07 15:09 UTC
      28 publications -->
 
 ## 2026
@@ -143,11 +143,15 @@ DOI: [10.1145/3706599.3720191](https://doi.org/10.1145/3706599.3720191)
 
 Loo, M.M.Z., Lužkov, G. and Burelli, P. (2025) ‘AntiCheatPT: A Transformer-Based Approach to Cheat Detection in Competitive Computer Games’, in 2025 IEEE conference on games, Presented at the Conference on Games , IEEE. Available at: https://doi.org/10.48550/arXiv.2508.06348, https://doi.org/10.1109/CoG64752.2025.11114092.
 
+DOI: [10.1109/cog64752.2025.11114092](https://doi.org/10.1109/cog64752.2025.11114092)
+
 *Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
 ### [Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)](https://researcher.itu.dk/p/en/research-outputs/advancing-face-to-face-emotion-communication-a-multimodal-dataset)
 
 Seikavandi, M.J., Dixen, L., Fimland, J., Desu, S.K., Zserai, A.-B., Lee, Y.S., Barrett, M.J. and Burelli, P. (2025) ‘Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)’, IEEE Transactions on Affective Computing. Available at: https://doi.org/10.48550/arXiv.2504.18969, https://doi.org/10.1109/taffc.2026.3710632.
+
+DOI: [10.1109/taffc.2026.3710632](https://doi.org/10.1109/taffc.2026.3710632)
 
 *Research output: Journal Article or Conference Article in Journal › Journal article*
 
@@ -192,6 +196,8 @@ DOI: [10.1109/cog60054.2024.10645578](https://doi.org/10.1109/cog60054.2024.1064
 ### [Modeling Face Emotion Perception from Naturalistic Face Viewing: Insights from Fixational Events and Gaze Strategies](https://researcher.itu.dk/p/en/research-outputs/modeling-face-emotion-perception-from-naturalistic-face-viewing-i)
 
 Seikavandi, M.J., Barrett, M.J. and Burelli, P. (2024) ‘Modeling Face Emotion Perception from Naturalistic Face Viewing: Insights from Fixational Events and Gaze Strategies’, in Recent advances in deep learning applications: new techniques and practical examples, Taylor & Francis. Available at: https://doi.org/10.48550/arXiv.2503.15926.
+
+DOI: [10.1201/9781003570882-5](https://doi.org/10.1201/9781003570882-5)
 
 *Research output: Conference Article in Proceeding or Book/Report chapter › Book chapter*
 
