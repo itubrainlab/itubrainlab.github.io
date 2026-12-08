@@ -1,7 +1,30 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://www.linkedin.com/company/itu-brain-lab
-     Written by scripts/update.py on 2026-12-07 15:08 UTC
+     Written by scripts/update.py on 2026-12-08 14:08 UTC
      10 updates -->
+
+## Last Friday, IT-Universitetet i København hosted its first Science & Strings event.
+
+*December 8, 2026*
+
+Last Friday, [IT-Universitetet i København](https://dk.linkedin.com/school/it-university-of-copenhagen/) hosted its first Science & Strings event. Three insightful talks by [Lene Nielsen](https://dk.linkedin.com/in/lenen), [Anders Sundnes Løvlie](https://dk.linkedin.com/in/anders-sundnes-l%C3%B8vlie-4924605) and [Anna Rogers](https://dk.linkedin.com/in/annargrs), an open exhibition from the ITU Labs, and amazing live music in between.
+
+The [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab) team showcased our research on computational cognitive models through deep learning and a few interactive demos and application. A lot of people had fun in particular with our brain-controlled relaxation demo developed for the event :). Thanks to you all for the great engagement and nice chats.
+
+Thanks also to [Morten Hjelholt](https://dk.linkedin.com/in/morten-hjelholt-60b510bb) and [Mads Vincent Hedegaard](https://dk.linkedin.com/in/mads-vincent-hedegaard) for creating Science & Strings and making room for the labs and to [Mads Andersen](https://dk.linkedin.com/in/mads-andersen-2a3118261) and [Gabriel Circiu](https://dk.linkedin.com/in/gabriel-circiu) for your invaluable work in the lab.
+
+We are already looking forward to the next one.
+
+\#BCI \#AI \#ComputationalCognitiveModelling \#GamesResearch \#ITU
+
+![](content/media/news/7536068339123535872-1.jpg)
+![](content/media/news/7536068339123535872-2.jpg)
+![](content/media/news/7536068339123535872-3.jpg)
+![](content/media/news/7536068339123535872-4.jpg)
+![Illusory face EEGNet](content/media/news/7536068339123535872-5.jpg)
+
+![](content/media/news/authors/burelli.jpg)
+*Posted by [Paolo Burelli](https://dk.linkedin.com/in/burelli) · [view on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536068339123535872/)*
 
 <div lang="da">
 
@@ -199,21 +222,3 @@ See you there! 👋
 
 ![](content/media/news/authors/burelli.jpg)
 *Posted by [Paolo Burelli](https://dk.linkedin.com/in/burelli) · [view on LinkedIn](https://www.linkedin.com/posts/activity-7497653798153154560-qzbW)*
-
-## Thrilled to be speaking at the Digital Tech Summit on November 5th! 🇩🇰
-
-*August 18, 2026*
-
-I’ll be presenting "The Mind as Interface and the Hard Problems Underneath" discuss the latest research results from the [ITU brAIn lab](https://dk.linkedin.com/company/itu-brain-lab) team.  
-Come join us for a discussion on the cognitive challenges shaping our digital future!
-
-🔗 Register here: [event.ing.dk/dts6/session/4412918/the-mind-as-interface-and…](https://event.ing.dk/dts6/session/4412918/the-mind-as-interface-and-the-hard-problems-underneath)
-
-Hope to see you there!
-
-[IT-Universitetet i København](https://dk.linkedin.com/school/it-university-of-copenhagen/) \#DigitalTechSummit \#AI \#CognitiveScience \#ITU \#ITUbrAInLab
-
-[AI](https://event.ing.dk/dts6/session/4412918/the-mind-as-interface-and-the-hard-problems-underneath)
-
-![](content/media/news/authors/burelli.jpg)
-*Posted by [Paolo Burelli](https://dk.linkedin.com/in/burelli) · [view on LinkedIn](https://www.linkedin.com/posts/activity-7495407807177887744-KW1S)*
