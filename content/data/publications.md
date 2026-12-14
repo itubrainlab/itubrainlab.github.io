@@ -1,9 +1,17 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://researcher.itu.dk/p/en/organisations/brain-lab
-     Written by scripts/update.py on 2026-12-08 14:09 UTC
-     28 publications -->
+     Written by scripts/update.py on 2026-12-14 20:45 UTC
+     29 publications -->
 
 ## 2026
+
+### [Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows](https://researcher.itu.dk/p/en/research-outputs/fqsyphpqbtfy-19981b67-6f19-42a0-9b9a-6ecf3cd51208)
+
+Hristova, M.Y., Scaramuzza, R.G., Popovici, C.-E., Burelli, P. and Tell, P. (2026) ‘Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows’, in Product-focused software process improvement, Lecture notes in computer science, Presented at the The 27th International Conference, Product-Focused Software Process Improvement, Springer, 199–214. Available at: https://doi.org/10.1007/978-3-032-45954-1_13.
+
+DOI: [10.1007/978-3-032-45954-1\_13](https://doi.org/10.1007/978-3-032-45954-1_13)
+
+*Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
 ### [Pseudo-Label Augmentation for Affect Sensing in Small Collaborative Groups](https://researcher.itu.dk/p/en/research-outputs/fqsyphpqbtfy-0b8b5285-4e03-4b87-853b-a53fc87be52e)
 
@@ -28,8 +36,6 @@ Dixen, L. (2026) Turning the AI microscope on the brain, PhD thesis, ITU-DS. Ava
 ### [Spatiotemporal Convolutions on EEG signal - A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets.](https://researcher.itu.dk/p/en/research-outputs/spatiotemporal-convolutions-on-eeg-signal-a-representation-learni)
 
 Dixen, L., Heinrich, S. and Burelli, P. (2026) ‘Spatiotemporal Convolutions on EEG signal - A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets.’, in 4th cognitive models and artificial intelligence conference, Proceedings of the cognitive models and artificial intelligence conference, Presented at the Symposium on AI & Neuroscience, IEEE. Available at: https://doi.org/10.48550/arXiv.2605.03874, https://doi.org/10.1109/AICCONF69182.2026.11600693.
-
-DOI: [10.1109/aicconf69182.2026.11600693](https://doi.org/10.1109/aicconf69182.2026.11600693)
 
 *Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
@@ -83,8 +89,6 @@ DOI: [10.1109/CoG64752.2025.11114086](https://doi.org/10.1109/CoG64752.2025.1111
 
 Tedeschi, G., Nielsen, R.K.L. and Burelli, P. (2025) ‘Using Psychophysiological Insights to Evaluate the Impact of Loot Boxes on Arousal’, in 2025 IEEE conference on games, Presented at the Conference on Games , IEEE. Available at: https://doi.org/10.48550/arXiv.2507.04906, https://doi.org/10.1109/CoG64752.2025.11114227.
 
-DOI: [10.1109/cog64752.2025.11114227](https://doi.org/10.1109/cog64752.2025.11114227)
-
 *Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
 ### [Using Biometrics to Understand AI-Assisted Coding Performance and its Perception - a Registered Report](https://researcher.itu.dk/p/en/research-outputs/using-biometrics-to-understand-ai-assisted-coding-performance-and)
@@ -111,8 +115,6 @@ DOI: [10.1007/978-3-031-89471-8\_47](https://doi.org/10.1007/978-3-031-89471-8_4
 
 Seikavandi, M.J., Fimland, J., Barrett, M.J. and Burelli, P. (2025) ‘Exploring the Temporal Dynamics of Facial Mimicry in Emotion Processing Using Action Units’, in 2025 IEEE international conference on automatic face and gesture, IEEE international conference on automatic face and gesture, Presented at the International Conference on Automatic Face and Gesture Recognition, IEEE. Available at: https://doi.org/10.48550/arXiv.2503.17306, https://doi.org/10.1109/FG61629.2025.11099296.
 
-DOI: [10.1109/fg61629.2025.11099296](https://doi.org/10.1109/fg61629.2025.11099296)
-
 *Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
 ### [Exploring Deep Learning Models for EEG Neural Decoding](https://researcher.itu.dk/p/en/research-outputs/exploring-deep-learning-models-for-eeg-neural-decoding)
@@ -126,8 +128,6 @@ DOI: [10.1007/978-3-031-82487-6\_12](https://doi.org/10.1007/978-3-031-82487-6_1
 ### [Evaluating Quality of Gaming Narratives Co-created with AI](https://researcher.itu.dk/p/en/research-outputs/evaluating-quality-of-gaming-narratives-co-created-with-ai)
 
 Valdivia Martinez, A. and Burelli, P. (2025) ‘Evaluating Quality of Gaming Narratives Co-created with AI’, in Proceedings of the 2025 IEEE conference on games, Presented at the Conference on Games , IEEE. Available at: https://doi.org/10.48550/arXiv.2509.04239, https://doi.org/10.1109/CoG64752.2025.11114354.
-
-DOI: [10.1109/cog64752.2025.11114354](https://doi.org/10.1109/cog64752.2025.11114354)
 
 *Research output: Conference Article in Proceeding or Book/Report chapter › Article in proceedings*
 
@@ -150,8 +150,6 @@ DOI: [10.1109/cog64752.2025.11114092](https://doi.org/10.1109/cog64752.2025.1111
 ### [Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)](https://researcher.itu.dk/p/en/research-outputs/advancing-face-to-face-emotion-communication-a-multimodal-dataset)
 
 Seikavandi, M.J., Dixen, L., Fimland, J., Desu, S.K., Zserai, A.-B., Lee, Y.S., Barrett, M.J. and Burelli, P. (2025) ‘Advancing Face-to-Face Emotion Communication: A Multimodal Dataset (AFFEC)’, IEEE Transactions on Affective Computing. Available at: https://doi.org/10.48550/arXiv.2504.18969, https://doi.org/10.1109/taffc.2026.3710632.
-
-DOI: [10.1109/taffc.2026.3710632](https://doi.org/10.1109/taffc.2026.3710632)
 
 *Research output: Journal Article or Conference Article in Journal › Journal article*
 
@@ -196,8 +194,6 @@ DOI: [10.1109/cog60054.2024.10645578](https://doi.org/10.1109/cog60054.2024.1064
 ### [Modeling Face Emotion Perception from Naturalistic Face Viewing: Insights from Fixational Events and Gaze Strategies](https://researcher.itu.dk/p/en/research-outputs/modeling-face-emotion-perception-from-naturalistic-face-viewing-i)
 
 Seikavandi, M.J., Barrett, M.J. and Burelli, P. (2024) ‘Modeling Face Emotion Perception from Naturalistic Face Viewing: Insights from Fixational Events and Gaze Strategies’, in Recent advances in deep learning applications: new techniques and practical examples, Taylor & Francis. Available at: https://doi.org/10.48550/arXiv.2503.15926.
-
-DOI: [10.1201/9781003570882-5](https://doi.org/10.1201/9781003570882-5)
 
 *Research output: Conference Article in Proceeding or Book/Report chapter › Book chapter*
 

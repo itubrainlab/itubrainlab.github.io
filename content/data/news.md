@@ -1,6 +1,6 @@
 <!-- GENERATED FILE - do not edit by hand.
      Source: https://www.linkedin.com/company/itu-brain-lab
-     Written by scripts/update.py on 2026-12-08 14:08 UTC
+     Written by scripts/update.py on 2026-12-14 20:44 UTC
      10 updates -->
 
 ## Last Friday, IT-Universitetet i København hosted its first Science & Strings event.
